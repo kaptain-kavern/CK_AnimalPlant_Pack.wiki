@@ -1,4 +1,4 @@
-#AnimalPack mod
+#Animal and Plant Pack mod
 ##Modding
 [Modding/Coding 101](https://github.com/RimWorldMod/RimworldModdingFiles/wiki)
 ##Dev Pages
