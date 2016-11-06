@@ -10,3 +10,5 @@ The purpose of the mod is a complete overhaul of Rimworld biomes : weather, anim
 - [[Boreal Forest]]
 - [[Tundra]]
 - [[Ice Sheet]]
+
+# [[Modding the mod|mod_tweaking]]
