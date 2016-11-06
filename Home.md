@@ -1,5 +1,4 @@
-#Animal and Plant Pack mod
-
+## Presentation
 The purpose of the mod is a complete overhaul of Rimworld biomes : weather, animals, plants
 
 - [[Tropical Rainforest]]
@@ -11,4 +10,4 @@ The purpose of the mod is a complete overhaul of Rimworld biomes : weather, anim
 - [[Tundra]]
 - [[Ice Sheet]]
 
-# [[Modding the mod|mod_tweaking]]
+### [[Modding the mod|mod_tweaking]]
