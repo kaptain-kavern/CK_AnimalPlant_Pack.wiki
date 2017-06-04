@@ -1,13 +1,6 @@
-## Presentation
-The purpose of the mod is a complete overhaul of Rimworld biomes : weather, animals, plants
+# Presentation
+The purpose of the mod is a complete overhaul of the tropical rainforest biomes : weather, animals, plants
 
-- [[Tropical Rainforest]]
-- [[Temperate Forest]]
-- [[Arid Shrubland]]
-- [[Desert]]
-- [[Extreme Desert]]
-- [[Boreal Forest]]
-- [[Tundra]]
-- [[Ice Sheet]]
+### [[Recap|Tropical Rainforest]]
 
 ### [[Modding the mod|mod_tweaking]]
